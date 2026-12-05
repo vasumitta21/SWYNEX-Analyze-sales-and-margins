@@ -1,0 +1,3 @@
+month,region,category,net_sales,cost,gross_profit,valid_transactions,returned_transactions,margin_pct,return_rate
+2026-01,North,Office,200.0,120,80.0,2,1,0.4,0.5
+2026-02,South,Home,0.0,0,0.0,1,1,N/A,1.0

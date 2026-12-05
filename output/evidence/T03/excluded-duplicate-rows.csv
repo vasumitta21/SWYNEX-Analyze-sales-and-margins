@@ -1,0 +1,2 @@
+source_row,order_id,date,region,category,quantity,unit_price,unit_cost,returned,reason
+3,SYN-01,2026-01-05,North,Office,2,100,60,0,exact_duplicate (first copy kept)

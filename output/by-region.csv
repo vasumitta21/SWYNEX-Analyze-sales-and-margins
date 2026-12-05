@@ -1,0 +1,5 @@
+region,net_sales,cost,gross_profit,valid_transactions,returned_transactions,margin_pct,return_rate
+East,183530.0,118497.12,65032.88,137,10,0.3543,0.073
+North,177930.0,113581.47,64348.53,126,11,0.3617,0.0873
+South,142400.0,94590.51,47809.49,113,11,0.3357,0.0973
+West,195320.0,127848.02,67471.98,107,7,0.3454,0.0654
